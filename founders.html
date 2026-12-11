@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Founders - Dreaming Tides</title>
+    <title>Founders & Contact - Dreaming Tides</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -18,57 +19,53 @@
             <ul class="nav-links">
                 <li><a href="index.html">Beranda</a></li>
                 <li><a href="vision-mission.html">Visi & Misi</a></li>
-                <li><a href="founders.html">Founders</a></li>
+                <li><a href="founders.html" class="active">Founders & Contact</a></li>
                 <li><a href="dtmun.html">DTMUN</a></li>
-                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="page-header" style="background: linear-gradient(rgba(102,126,234,0.8), rgba(118,75,162,0.8)), url('images/bg-pattern.jpg'); background-size: cover; background-position: center;">
+    <section class="page-header" style="background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); padding: 8rem 2rem 4rem;">
         <div class="container">
-            <h1>Founders</h1>
+            <h1>Founders & Contact</h1>
+            <p style="max-width: 600px; margin: 1rem auto 0; opacity: 0.9;">Mari terhubung dengan tim dan pengurus Dreaming Tides.</p>
         </div>
     </section>
 
     <main>
-        <section class="container">
-            <div class="row">
-                <div class="column left">
-                    <div class="founder-card">
-                        <div class="founder-image">
-                            <svg viewBox="0 0 300 300" class="founder-svg">
-                                <path d="M150,0 C75,150 225,150 150,300 L150,0 Z" fill="#667eea"/>
-                                <text x="150" y="150" text-anchor="middle" fill="white" font-size="20" font-family="Inter">FT</text>
-                            </svg>
-                        </div>
-                        <div class="founder-info">
-                            <h3>Founder & CEO</h3>
-                            <p><strong>Nama: </strong>[Nama Founder]</p>
-                            <p><strong>Email: </strong>dreamingtides.hope@gmail.com</p>
-                            <p><strong>Instagram: </strong>@dreamingtides.id</p>
-                            <p><strong>No. HP: </strong>+62 858-1125-2160</p>
-                            <p class="founder-desc">"Visi kami adalah menciptakan perubahan yang berkelanjutan melalui pendidikan dan empowerment yangaksesibel bagi semua kalangan generasi muda Indonesia."</p>
-                        </div>
+        <section class="container" style="padding: 4rem 2rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; margin-bottom: 4rem;">
+
+                <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.06); border: 1px solid #eee;">
+                    <div style="background: linear-gradient(135deg, var(--primary), var(--secondary)); padding: 2.5rem; text-align: center; color: white;">
+                        <div style="width: 80px; height: 80px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem;">👑</div>
+                        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 0.3rem;">Founder & CEO</h3>
+                        <p style="opacity: 0.9; font-size: 0.9rem;">Dreaming Tides</p>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <ul style="list-style: none; color: var(--text); font-size: 0.95rem; line-height: 2;">
+                            <li>📞 <strong>Phone/WhatsApp:</strong> <a href="https://wa.me/6285811252160" target="_blank" style="color: var(--primary); text-decoration: none;">+62 858-1125-2160</a></li>
+                            <li>📧 <strong>Email:</strong> <a href="mailto:dreamingtides.hope@gmail.com" style="color: var(--primary); text-decoration: none;">dreamingtides.hope@gmail.com</a></li>
+                            <li>📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/dreamingtides.id" target="_blank" style="color: var(--primary); text-decoration: none;">@dreamingtides.id</a></li>
+                        </ul>
                     </div>
                 </div>
-                <div class="column right">
-                    <div class="founder-card">
-                        <div class="founder-image">
-                            <svg viewBox="0 0 300 300" class="founder-svg">
-                                <path d="M150,0 C75,150 225,150 150,300 L150,0 Z" fill="#764ba2"/>
-                                <text x="150" y="150" text-anchor="middle" fill="white" font-size="20" font-family="Inter">DT</text>
-                            </svg>
-                        </div>
-                        <div class="founder-info">
-                            <h3>Deputy Chair</h3>
-                            <p><strong>Nama: </strong>[Nama Deputy]</p>
-                            <p><strong>Email: </strong>deputy@dreamingtides.id</p>
-                            <p><strong>Instagram: </strong>@deputy.dreamingtides</p>
-                            <p class="founder-desc">"Kepemimpinan yang adil dimulai dari kemampuan mendengarkan dan memahami kebutuhan komunitas."</p>
-                        </div>
+
+                <div style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.06); border: 1px solid #eee;">
+                    <div style="background: linear-gradient(135deg, var(--secondary), var(--accent)); padding: 2.5rem; text-align: center; color: white;">
+                        <div style="width: 80px; height: 80px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 2rem;">🌊</div>
+                        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 0.3rem;">Official Handles</h3>
+                        <p style="opacity: 0.9; font-size: 0.9rem;">Dreaming Tides Community</p>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <ul style="list-style: none; color: var(--text); font-size: 0.95rem; line-height: 2;">
+                            <li>📧 <strong>Main Email:</strong> dreamingtides.hope@gmail.com</li>
+                            <li>📸 <strong>Main IG:</strong> <a href="https://www.instagram.com/dreamingtides.id" target="_blank" style="color: var(--secondary); text-decoration: none;">@dreamingtides.id</a></li>
+                            <li>🏛️ <strong>DTMUN IG:</strong> <a href="https://www.instagram.com/dtmun.id" target="_blank" style="color: var(--secondary); text-decoration: none;">@dtmun.id</a></li>
+                        </ul>
                     </div>
                 </div>
+
             </div>
         </section>
     </main>
@@ -81,17 +78,14 @@
                 </div>
                 <p class="footer-desc">Mewujudkan generasi muda Indonesia yang memiliki pemikiran tangguh, suara berani, dan hati berkaruna.</p>
                 <div class="footer-links">
-                    <a href="#">Instagram</a>
-                    <a href="#">Twitter</a>
-                    <a href="#">YouTube</a>
+                    <a href="https://www.instagram.com/dreamingtides.id" target="_blank">Instagram</a>
+                    <a href="mailto:dreamingtides.hope@gmail.com">Email</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Dreaming Tides. Hak cipta dilindungi.</p>
+                <p>&copy; 2026 Dreaming Tides. All rights reserved.</p>
             </div>
         </div>
     </footer>
-
-    <script src="js/script.js"></script>
 </body>
 </html>
